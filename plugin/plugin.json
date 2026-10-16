@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ben-ux-writing",
+  "version": "0.1.3",
+  "description": "jaechi 기준의 한국어 제품 문구 작성·워싱·피드백. 개발 초안.",
+  "author": {
+    "name": "jaechi"
+  },
+  "license": "MIT"
+}
