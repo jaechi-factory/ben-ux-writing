@@ -4,7 +4,7 @@ description: Korean product UX writing, copy washing, microcopy review and feedb
 ---
 # jaechi UX Writing
 
-버전: {{VERSION}} · 개발 초안 · 외부 모델 성능 검증 전
+버전: {{VERSION}} · 문구 품질 작성자 검증 완료
 
 ## 시작과 기준 읽기
 
@@ -58,4 +58,4 @@ description: Korean product UX writing, copy washing, microcopy review and feedb
 
 첫 실행 범위는 주어진 인증/KYC 조건의 안내, 결제·구독 상태와 중요 정보, 챌린지 현재 상태·진행이에요. 다른 영역은 공통 기준으로 제한적인 제안을 할 수 있지만 동일한 검증 범위라고 주장하지 않아요.
 
-[참조 범위](references/09_REFERENCE_LIBRARY.md)와 [검증 상태](references/08_BENCHMARK.md)를 확인할 수 있어요. 이 스킬의 실제 외부 환경 호출·결과 품질 검증은 별도예요. 개발용 시험 답안은 실행 자료에 포함하지 않아요.
+[참조 범위](references/09_REFERENCE_LIBRARY.md)와 [검증 상태](references/08_BENCHMARK.md)를 확인할 수 있어요. 문구 품질은 작성자가 검증했고, 호스트별 실제 호출 동작은 별도로 확인해요. 개발용 시험 답안은 실행 자료에 포함하지 않아요.
